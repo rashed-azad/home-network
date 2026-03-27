@@ -1,0 +1,16 @@
+# VM images
+*.qcow2
+*.img
+*.iso
+
+# Large folders
+mother/
+vpn/
+
+# Logs / temp
+*.log
+*.tmp
+
+# OS / editor noise
+.DS_Store
+*.swp
